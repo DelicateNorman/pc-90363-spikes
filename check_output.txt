@@ -1,0 +1,31 @@
+$ python3 -I -B submission/balls.py
+Q [0.881373587019543025232609 +/- 3.25e-25]
+a [0.710680274818672982382734 +/- 2.05e-25]
+G [0.180311355203438027670199 +/- 2.46e-25]
+gap [0.735240274521864595883768 +/- 4.63e-25]
+stripe [-1.79157178813624757096334 +/- 5.30e-25]
+J [3.72659967614498701226442 +/- 4.23e-24]
+B [3.15808810662532259800315 +/- 3.51e-24]
+K [0.974093557974223627151252 +/- 3.84e-25]
+y [0.291495267321665195254229 +/- 1.04e-25]
+C [1.89010127277831742868023 +/- 8.30e-25]
+A [1.61425227748141243884514 +/- 1.11e-24]
+both folds; endpoint deletion and permutation controls detected
+
+$ python3 -I -B submission/mixed.py
+digits 65 three times the symmetric multiplier -1.791571788136247570963339470877414
+angle 0.01 absolute error 4.35298371e-5
+angle 1.0e-5 absolute error 4.35695943e-11
+angle 1.0e-10 absolute error 4.35695943e-21
+angle 1.0e-15 absolute error 4.35695943e-31
+omitting mean feedback changes the multiplier by 0.073087947928885
+digits 110 three times the symmetric multiplier -1.791571788136247570963339470877414
+angle 0.01 absolute error 4.35298371e-5
+angle 1.0e-5 absolute error 4.35695943e-11
+angle 1.0e-10 absolute error 4.35695943e-21
+angle 1.0e-15 absolute error 4.35695943e-31
+omitting mean feedback changes the multiplier by 0.073087947928885
+
+$ python3 -I -B submission/circles.py
+10 20 normalized increments 2.00006056879041749 1.0000225587789133 3.00008312756933079
+20 40 normalized increments 2.00000000254436631 1.00000000109679042 3.00000000364115673
